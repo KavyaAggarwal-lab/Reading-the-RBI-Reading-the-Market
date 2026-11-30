@@ -1,7 +1,7 @@
 # Reading the RBI, Reading the Market
 ### Connecting Policy Language to Market Movements
 
-**Winter in Data Science (WiDS) 2026 | Mentor: Kavya Aggarwal**
+**Winter in Data Science (WiDS) 2026 | Mentor: Kavya Aggarwal  Co-Mentor: Rajit Gupta **
 
 **Domains:** Quantitative Analytics (primary), NLP (secondary)
 **Level:** Beginner to intermediate
